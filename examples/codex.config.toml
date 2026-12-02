@@ -1,0 +1,3 @@
+[mcp_servers.advify]
+url = "https://mcp.advify.ru"
+bearer_token_env_var = "ADVIFY_TOKEN"

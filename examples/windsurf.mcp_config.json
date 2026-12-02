@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "advify": {
+      "serverUrl": "https://mcp.advify.ru",
+      "headers": { "Authorization": "Bearer adv_ваш_ключ" }
+    }
+  }
+}

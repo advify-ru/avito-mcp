@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "advify": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote@latest", "https://mcp.advify.ru", "--transport", "http-only", "--header", "Authorization:${ADVIFY_AUTH}"],
+      "env": { "ADVIFY_AUTH": "Bearer adv_ваш_ключ" }
+    }
+  }
+}

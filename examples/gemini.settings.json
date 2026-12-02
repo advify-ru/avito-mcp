@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "advify": {
+      "httpUrl": "https://mcp.advify.ru",
+      "headers": { "Authorization": "Bearer $ADVIFY_TOKEN" }
+    }
+  }
+}

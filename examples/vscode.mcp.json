@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "advify": {
+      "type": "http",
+      "url": "https://mcp.advify.ru",
+      "headers": { "Authorization": "Bearer ${input:advify_token}" }
+    }
+  },
+  "inputs": [
+    { "type": "promptString", "id": "advify_token", "description": "Ключ Advify", "password": true }
+  ]
+}
